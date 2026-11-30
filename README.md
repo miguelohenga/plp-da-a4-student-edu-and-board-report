@@ -6,10 +6,10 @@ This repository contains two analytics engagements.
 **Engagement 2:** Analyzed Duka Electronics sales data to create a visual board report and a live dashboard, providing actionable recommendations for where the CEO should focus for the second half of 2026.
 
 ## How to Run
+1. ## How to Run
 1. Run `python generate_data.py` to generate the raw `student_performance.csv` and `duka_sales.csv` files.
-2. Open `student_eda.ipynb` to view the full Exploratory Data Analysis (EDA).
-3. Open `board_report.ipynb` to view the code that generated the visual charts.
-4. View the live dashboard and report in `dashboard.md`.
+2. Open `student_eda.ipynb` to view the full Exploratory Data Analysis (EDA) for the students, as well as the code that generated the Duka visual charts.
+3. View the live dashboard and report in `dashboard.md`.
 
 ## Five Key EDA Insights
 1. **School Type Gap:** Private school students score significantly higher on average than Public school students.
